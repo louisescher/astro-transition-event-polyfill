@@ -1,5 +1,11 @@
 # astro-transition-event-polyfill
 
+## 1.2.2
+
+### Patch Changes
+
+- [#7](https://github.com/louisescher/astro-transition-event-polyfill/pull/7) [`8b7fd0b`](https://github.com/louisescher/astro-transition-event-polyfill/commit/8b7fd0b25f91210ad5cd21586bd2ee72a18edc96) Thanks [@louisescher](https://github.com/louisescher)! - Adds support for Astro 7
+
 ## 1.2.1
 
 ### Patch Changes
